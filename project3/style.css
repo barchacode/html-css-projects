@@ -1,0 +1,57 @@
+html,body{
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+.sec1{
+    background-image: url(images/image1.jpg);
+    min-height: 100%;
+    
+}
+.text1{
+    position: absolute;
+    top: 50%;
+    text-align: center;
+    width: 100%;
+    text-transform: uppercase;
+    color: white;
+    
+}
+.backg{
+    background-color: rgb(66, 55, 55);
+    padding: 20px;
+    font-size: 30px;
+}
+.sec2,.sec4{
+    padding: 50px;
+    text-align: center;
+    background-color: rgb(33, 29, 29);
+    color: grey;
+}
+.sec3{
+    background-image: url(images/image2.jpg);
+    min-height: 100%;
+    
+    
+}
+.text3{
+    position: absolute;
+    top: 50%;
+    text-align: center;
+    width: 100%;
+    text-transform: uppercase;
+    color: white;}
+
+.sec1,.sec3{
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.dark{
+    background-color: rgb(230, 219, 219);
+    color: grey;
+    
+}

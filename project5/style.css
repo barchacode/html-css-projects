@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.4;
+    font-weight: 300;
+}
+.logo{
+    width: 201px;
+    height: 76px;
+    margin-left: 50px;
+}
+.food_img{
+    margin-top: 25px;
+    margin-left: 80px;
+    border-radius: 50%;
+    width: 512px;
+    height: 514px;
+}
+.food{
+    display: flex;
+    width: 562px;
+    height: 377px;
+    margin-top: 30px;
+    
+}
+.offer{
+    margin-top: 90px;
+    margin-left: 100px;
+    width: 562px;
+    height: 168px;
+}
+.off{
+    background-color: #149F39;
+    width: 205px;
+    height: 35px;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    color: white;
+    
+}
+
+.offer h1{
+    width: 562px;
+    height: 168px;
+    font-size: 72px;
+    margin-top: 20px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+
+}
+.text{
+    width: 363px;
+    height: 35px;
+    font-size: 12px;
+    margin-top: 30px;
+
+}
+.explore{
+    background-color: #FFC066;
+    width: 174px;
+    height: 57px;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    color: white;
+    margin-top: 20px;
+}
+.grp{
+    width: 878px;
+    height: 109px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 200px;
+    margin-left: 200px;
+}
+.grp1,.grp2,.grp3{
+    width: 269px;
+    height: 83px;
+    display: flex;
+}
+.grp1 img,.grp2 img,.grp3 img{
+    width: 80px;
+    height: 83px;
+    margin-right: 15px;
+}
+.dis h2{
+    font-size: 18px;
+}
+.dis p{
+    font-size: 14px;
+}
+.menu{
+    background-color: #149F39;
+    width: 147px;
+    height: 43px;
+    display: flex;
+    justify-content: center;   
+    align-items: center;
+    margin: auto;
+    
+}
+.para{
+    font-size: 36px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 13px;
+    
+
+
+}
+.page2{
+    display: flex;
+    flex-direction: column;
+}
+
+.grid{
+    display: grid;
+    gap: 10px;
+    grid-template-areas: 
+    "i1 i1 i2 i3"
+    "i1 i1 i2 i7"
+    "i4 i5 i6 i7";
+
+}
+.item1{
+    grid-area: i1;
+}
+.item2{
+    grid-area: i2;
+}
+.item3{
+    grid-area: i3;
+}
+.item4{
+    grid-area: i4;
+}
+.item5{
+    grid-area: i5;
+}
+.item6{
+    grid-area: i6;
+}
+.item7{
+    grid-area: i7;
+}
