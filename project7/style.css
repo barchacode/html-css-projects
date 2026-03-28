@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    font-family: "Roboto", sans-serif;
+    line-height: 1.4;
+    font-weight: 300;
+}
+.chann img{
+    border-radius: 100%;
+    width: 40px;
+    height: 40px;
+    rotate: 0%;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    
+    padding-right: 20px;
+    padding-bottom: 10px;
+    box-shadow: 0 2px 6px -2px rgb(0,0,0,0.1);
+    
+
+}
+.logo img{
+    width: 94px;
+    height: 20px;
+    margin-top: 28px;
+}
+.center{
+    display: flex;
+    margin-top: 13px;
+    margin-left: 200px;
+
+
+}
+.search{
+    display: flex;
+
+}
+.search input{
+    min-width: 580px;
+    padding: 10px 20px;
+    border: 0.5px solid rgb(237, 227, 227);
+    font-size: 20px;
+}
+.search button{
+    border: none;
+    padding: 10px 20px;
+
+}
+.mic{
+    background:rgb(142, 140, 140) ;
+    border-radius: 50%;
+    padding: 15px;
+    margin-left: 20px;
+    display: grid;
+    place-items: center;
+}
+.mic img{
+    width: 24px;
+    height: 24px;
+}
+.side_nav{
+    margin-top: 13px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: 60px;
+
+}
+.tag{
+    display: flex;
+    gap: 20px;
+    margin-left: 50px;
+    margin-top: 15px;
+
+
+}
+.dark{
+    background-color: black;
+    color: white;
+    
+    border-radius: 36px;
+    display: grid;
+    place-items: center;
+    padding: 5px 15px;
+}
+.light{
+    background-color: rgb(213, 210, 210);
+    border-radius: 36px;
+    display: grid;
+    place-items: center;
+    padding: 5px 15px;
+}
+.con{
+    display: flex;
+}
+.bars img {
+    margin-bottom: 30px;
+}
+.side_icons p{
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: -8px;
+}
+.side_icons{
+    display: grid;
+    margin-bottom: 20px;
+    place-items: center;
+    
+}
+aside{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    margin-top: 20px;
+    padding-left: 5px;
+    padding-right: 10px;
+    
+}
+.side_icons img{
+    width: 30px;
+
+    
+
+}
+.cont_head{
+    width: 100%;
+    
+}
+header{
+    margin-bottom: 10px;
+
+}
+main {
+    min-width: 100vh;
+    background: rgb(234, 228, 228);
+}
+.content{
+    display: flex;
+    padding-left: 5px;
+}
+.card img{
+    width: 256px;
+    height: 144px;
+    
+}
+.card{
+    margin: 20px 5px 5px 5px;
+    width: 256px;
+    height: 193px;
+    
+}
+.text{
+    padding-left: 10px;
+    width: 240px;
+    height: 39px;
+    margin-top: -5px;
+    gap: 6px;
+}
+.text h3{
+    font-size: 12px;
+    
+}
+.text p{
+    font-size: 9px;
+}
+.card_cont{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(320px, 300px) );
+    justify-content: start;
+}
+.chan img{
+    border-radius: 100%;
+    width: 25px;
+    height: 25px;
+    margin-top: -5px;
+}
+
+
+
